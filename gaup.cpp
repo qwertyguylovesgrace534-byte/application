@@ -1,13 +1,15 @@
 #include <iostream>
 using namespace std;
 int main () {
-  int nido;
-int milo;
-milo = 25 ; nido = 33
+  int nido = 33;
+int milo = 25;
+string choice ;
+   
   cout<<"please enter your preferred cereal for the price" <<endl;
-if (cin>>milo) 
-  cout<< "$"milo <<endl; 
+cin >> choice;
+  if (choice ==milo) 
+  cout<< "$" << milo <<endl; 
 else
-  cout<< "$"nido
+  cout<< "$" << nido endl;
     }
 return 0;
